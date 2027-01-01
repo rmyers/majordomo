@@ -36,10 +36,10 @@ To configure manually, create `~/.majordomo/config.json`:
 ```json
 {
   "llm": {
-    "provider": "ollama",
+    "provider": "omlx",
     "model": "llama3.2",
-    "url": "http://localhost:11434",
-    "apiKey": ""
+    "url": "http://localhost:9000",
+    "apiKey": "secret-here"
   }
 }
 ```
